@@ -45,6 +45,7 @@ app.*.map.json
 /android/app/release
 
 # Environment secrets / local config
+config.env
 .env
 .env.local
 .env.*.local
